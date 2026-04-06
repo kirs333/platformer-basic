@@ -32,3 +32,22 @@ This project is part of my learning process in game development. It represents a
 ## Status
 
 Work in progress (early stage)
+
+## How to Play
+
+### Option 1: Download and Run (Recommended)
+
+1. Go to the **Releases** section of this repository
+2. Download the game file (e.g. `.exe`)
+3. Run the file to play
+
+No setup required.
+
+### Option 2: Run in Godot
+
+1. Download this repository
+2. Open Godot Engine
+3. Click "Import"
+4. Select the `project.godot` file
+5. Open the project and press **F5** to run
+
